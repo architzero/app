@@ -105,7 +105,7 @@ const Dashboard = () => {
                   <FileText className="h-6 w-6 text-emerald-500" />
                 </div>
               </div>
-            </Card>
+            </CardContent>
           </Card>
         </div>
 
